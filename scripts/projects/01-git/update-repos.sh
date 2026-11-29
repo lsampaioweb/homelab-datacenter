@@ -100,7 +100,7 @@ measure_time "Updating 03-home-edge-firewall" update_git_repository "$GIT_DIR/ho
 measure_time "Updating 04-home-edge-ldap" update_git_repository "$GIT_DIR/home" "04-home-edge-ldap"
 measure_time "Updating 05-home-edge-postgresql" update_git_repository "$GIT_DIR/home" "05-home-edge-postgresql"
 measure_time "Updating 06-home-edge-zabbix" update_git_repository "$GIT_DIR/home" "06-home-edge-zabbix"
-measure_time "Updating 07-home-edge-grafana" update_git_repository "$GIT_DIR/home" "07-home-edge-grafana"
+measure_time "Updating 07-home-grafana" update_git_repository "$GIT_DIR/home" "07-home-grafana"
 measure_time "Updating 08-home-edge-k3s" update_git_repository "$GIT_DIR/home" "08-home-edge-k3s"
 
 # Return to the original directory.
